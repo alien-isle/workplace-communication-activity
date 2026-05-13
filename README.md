@@ -27,4 +27,7 @@ BEGIN
     END FUNCTION
 
     CALL MorningSyncMeeting()
+
+    ## Glossary
+    The term Down refers to a state where a server or service is offline and unreachable by users.
 END
