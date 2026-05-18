@@ -27,4 +27,23 @@ BEGIN
     END FUNCTION
 
     CALL MorningSyncMeeting()
+
+    ## Glossary
+    The term Down refers to a state where a server or service is offline and unreachable by users.
+
+    The term Ping refers to a utility used to test network connectivity to a host, or colloquially, the act of quickly contacting a team member for an update.
+
+    The term Bug refers to an error, flaw, or fault in software code that causes it to produce an incorrect or unexpected result.
+
+    The term Sandbox refers to an isolated testing environment that allows developers to run and test code safely without affecting the live application.
+
+    The term Prod refers to the production environment, which is the live, public-facing server where the finalized software is used by actual end-users.
+
+    The term Hotfix refers to an emergency, fast-tracked piece of code designed to fix a critical bug in a live environment immediately.
+
+    The term Patch refers to a set of changes or software updates designed to fix bugs, optimize performance, or add minor enhancements to a program.
+
+    The term Backdoor refers to a hidden, covert method of bypassing normal authentication or security controls to gain access to a system.
+
+    The term Legacy refers to an outdated or obsolete system, application, or codebase that remains in use because it still supports essential operations.
 END
