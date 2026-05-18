@@ -28,3 +28,17 @@ BEGIN
 
     CALL MorningSyncMeeting()
 END
+
+## Operational Terms and Glossary
+
+Here are the definitions for the technical and workplace terms used in our team sync logs:
+
+*   Down (NDOW): This means a server or system is currently not working or unavailable.
+*   Ping (GPNI / GNPI): A workplace term that means to message, contact, or notify a teammate for an update.
+*   Bug (UGB): A glitch or mistake in the software code that makes a feature work incorrectly.
+*   Sandbox (0NASDBX / OXNSADB): An isolated testing environment where developers can safely test code changes without breaking the live site.
+*   Prod (DORP): Short for Production, which is the live server that real customers use.
+*   Hotfix (XTFIOTH): An emergency code update made quickly to fix a major live issue right away.
+*   Patch (THCAP): A small software update used to fix a bug or a security issue.
+*   Backdoor (RKOABODC): A hidden security loophole that allows unauthorized users to get past normal security controls.
+*   Legacy (CYELGA): An old or outdated software module or system that is still being used but needs to be replaced.
